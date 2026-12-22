@@ -12,7 +12,7 @@
 <br />
 
 [![GitHub](https://img.shields.io/badge/GitHub-katexd1337-white?style=flat-square&logo=github&logoColor=black)](https://github.com/katexd1337)
-[![Discord](https://img.shields.io/badge/Discord-Community-white?style=flat-square&logo=discord&logoColor=black)](https://discord.gg/jmc)
+[![Discord](https://img.shields.io/badge/Discord-Community-white?style=flat-square&logo=discord&logoColor=black)](https://discord.gg/mdac)
 [![Website](https://img.shields.io/badge/Website-Portfolio-white?style=flat-square&logo=googlechrome&logoColor=black)](https://katexd.devs.surf/)
 
 </div>
