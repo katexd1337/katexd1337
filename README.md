@@ -155,10 +155,4 @@ A minimal Windows forensic utility that reads Background Activity Moderator (BAM
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=19&duration=1&pause=999999&color=FFFFFF&center=true&vCenter=true&width=400&lines=08+%2F+CONTRIBUTION+ACTIVITY" alt="08 / CONTRIBUTION ACTIVITY" />
-
-<br />
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=katexd1337&bg_color=000000&color=AAAAAA&line=FFFFFF&point=FFFFFF&area=true&hide_border=true" />
-
 </div>
