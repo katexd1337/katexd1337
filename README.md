@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- CUSTOM LOGO: Replace YOUR_LOGO_URL with your logo image URL -->
-<img src="https://i.imgur.com/PMT6GRu.png" width="135" alt="KATEXD1337 Logo" />
+<img src="xd" width="135" alt="KATEXD1337 Logo" />
 
 <br />
 
